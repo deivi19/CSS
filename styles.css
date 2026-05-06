@@ -1,0 +1,77 @@
+p {  
+    color: blue;
+    font-family: Avenir, sans-serif;
+}
+
+.my-class {
+    color: red;
+    font-family: Avenir, sans-serif;
+    background-color: lightblue;
+}
+
+#my-id {
+    color: green;
+    font-family: Courier, monospace;
+}
+
+div p {
+    color: #238923; 
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lightblue;
+}
+
+div, button, #my-id {
+    color: black;
+    font-family: "Courier New", Courier, monospace; 
+}
+
+/* IDs específicos */
+#first {
+    background-color: green;
+    width: auto;
+    font-family: serif;
+}
+
+#second {
+    background-color: white;
+    color: black; 
+    width: auto;
+    font-family: monospace;
+}
+
+#third {
+    background-color: red;
+    width: auto;
+    font-family: fantasy; 
+}
+
+
+pre {
+    display: block;
+    font-family: monospace;
+    white-space: pre;
+    margin: 1em 0;
+} 
+
+ul {
+    display: block;
+    list-style-type: disc;
+    padding-left: 40px; 
+    margin: 1em 0;
+}
+
+
+.instructions {
+    position: relative;
+    top: 1.6em;
+    display: block;
+}
+
+.instructions-container {
+    margin-bottom: 2em;
+}
+
+.instructions-container label {
+    display: inline-block;
+    margin-bottom: 5px;
+}
